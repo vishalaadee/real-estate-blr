@@ -1,3 +1,5 @@
+import pathlib
+
 import geo
 import verified
 
@@ -12,8 +14,11 @@ def test_room_sorted_short_side_first():
     assert verified.room_to_ft("15'6\"x11'0\"") == [11.0, 15.5]
 
 
+SAMPLE = pathlib.Path(__file__).parent / "fixtures" / "verified_sample.json"  # hand-verified rows in the data/verified format
+
+
 def test_load_verified_araya_and_heritage():
-    v = {s["name"]: s for s in verified.load_verified()}
+    v = {s["name"]: s for s in verified.load_verified(SAMPLE)}
     ar = v["Pioneer Araya"]["unit_types"][0]
     assert [11.583, 16.0] in v["Pioneer Urban Presidia"]["unit_types"][0]["bedrooms"]
     assert ar["confidence"] == "primary" and ar["page"] == "17" and ar["rooms_complete"]
