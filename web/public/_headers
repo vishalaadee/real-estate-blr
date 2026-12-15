@@ -1,0 +1,5 @@
+# Cloudflare Pages: built files have hashed names, data changes only when the pipeline runs.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/data/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400

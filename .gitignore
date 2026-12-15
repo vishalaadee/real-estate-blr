@@ -1,0 +1,15 @@
+pipeline/cache/
+pipeline/cache_*.log
+pipeline/out/*/osm_buildings.geojson
+pipeline/out/*/mb_index.json
+pipeline/out/*/mb_projects.json
+node_modules/
+web/dist/
+.DS_Store
+__pycache__/
+.pytest_cache/
+
+pipeline/cache_*.log
+data/verified/*-ai.json.bak
+
+web/.wrangler/

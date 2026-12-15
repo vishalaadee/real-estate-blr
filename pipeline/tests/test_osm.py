@@ -1,0 +1,33 @@
+import osm_fetch
+
+
+def g(*pts):
+    return [{"lon": x, "lat": y} for x, y in pts]
+
+
+def test_ring_from_relation_joins_reversed_segments():
+    el = {"members": [
+        {"role": "outer", "geometry": g((0, 0), (1, 0), (1, 1))},
+        {"role": "outer", "geometry": g((0, 0), (0, 1), (1, 1))},  # reversed direction
+        {"role": "inner", "geometry": g((0.2, 0.2), (0.3, 0.2))},
+    ]}
+    rings = osm_fetch.ring_from_relation(el)
+    assert len(rings) == 1
+    assert rings[0][0] == rings[0][-1] and len(rings[0]) == 5
+
+
+def test_height_of():
+    assert osm_fetch.height_of({"height": "60 m"}) == 60
+    assert osm_fetch.height_of({"building:levels": "10"}) == 32
+    assert osm_fetch.height_of({}) is None
+
+
+def test_poi_kind_metro_rail_and_shops():
+    assert osm_fetch.poi_kind({"railway": "station", "station": "subway", "name": "Indiranagar"}) == "metro"
+    assert osm_fetch.poi_kind({"railway": "station", "network": "Namma Metro", "name": "Baiyappanahalli"}) == "metro"
+    assert osm_fetch.poi_kind({"railway": "station", "operator": "BMRCL", "name": "Hosahalli"}) == "metro"
+    assert osm_fetch.poi_kind({"railway": "station", "name": "Bangalore Cantonment"}) == "rail"
+    assert osm_fetch.poi_kind({"railway": "halt", "name": "Carmelaram"}) == "rail"
+    assert osm_fetch.poi_kind({"shop": "supermarket", "name": "Metro Cash and Carry"}) == "shopping"
+    assert osm_fetch.poi_kind({"amenity": "school", "name": "Metro School"}) == "school"
+    assert osm_fetch.poi_kind({"leisure": "park", "name": "Cubbon Park"}) == "park"

@@ -1,0 +1,161 @@
+{
+  "bangalore": {
+    "name": "Bengaluru",
+    "magicbricks": "bangalore",
+    "bbox": [
+      12.65,
+      77.3,
+      13.32,
+      77.9
+    ],
+    "keep": [
+      12.55,
+      77.2,
+      13.45,
+      78.0
+    ],
+    "view": [
+      12.83,
+      77.47,
+      13.1,
+      77.78
+    ],
+    "center": [
+      77.62,
+      12.96
+    ],
+    "zoom": 10.9,
+    "rera": "K-RERA",
+    "rera_url": "https://rera.karnataka.gov.in",
+    "hubs": [
+      {
+        "name": "Manyata Tech Park",
+        "area": "Nagawara, Hebbal ORR",
+        "lat": 13.05025,
+        "lng": 77.62342,
+        "src": "https://en.wikipedia.org/wiki/Manyata_Embassy_Business_Park"
+      },
+      {
+        "name": "Embassy TechVillage",
+        "area": "Devarabisanahalli, ORR",
+        "lat": 12.93138,
+        "lng": 77.69119,
+        "src": "https://en.everybodywiki.com/Embassy_TechVillage"
+      },
+      {
+        "name": "Bellandur ORR (RMZ Ecospace, Ecoworld)",
+        "area": "Bellandur",
+        "lat": 12.92611,
+        "lng": 77.67583,
+        "src": "https://en.wikipedia.org/wiki/Bellandur"
+      },
+      {
+        "name": "ITPB (International Tech Park)",
+        "area": "Whitefield",
+        "lat": 12.98564,
+        "lng": 77.73588,
+        "src": "https://en.wikipedia.org/wiki/International_Tech_Park,_Bengaluru"
+      },
+      {
+        "name": "Bagmane Tech Park",
+        "area": "CV Raman Nagar",
+        "lat": 12.97861,
+        "lng": 77.66111,
+        "src": "https://latitude.to/satellite-map/in/india/9867/bagmane-tech-park"
+      },
+      {
+        "name": "Embassy GolfLinks",
+        "area": "Domlur",
+        "lat": 12.9491,
+        "lng": 77.64431,
+        "src": "https://en.wikipedia.org/wiki/Embassy_GolfLinks_Business_Park"
+      },
+      {
+        "name": "Koramangala",
+        "area": "Koramangala",
+        "lat": 12.9259,
+        "lng": 77.6229,
+        "src": "https://en.wikipedia.org/wiki/Koramangala"
+      },
+      {
+        "name": "MG Road (CBD)",
+        "area": "Central Bengaluru",
+        "lat": 12.9738,
+        "lng": 77.61189,
+        "src": "https://en.wikipedia.org/wiki/M_G_Road,_Bengaluru"
+      },
+      {
+        "name": "Electronic City Phase 1",
+        "area": "Hosur Road",
+        "lat": 12.8507,
+        "lng": 77.66319,
+        "src": "https://www.findlatitudeandlongitude.com/l/infosys+electronic+city+phase+1/538664/"
+      },
+      {
+        "name": "Global Village Tech Park",
+        "area": "Mysore Road, RR Nagar",
+        "lat": 12.9204,
+        "lng": 77.50429,
+        "src": "https://en.wikipedia.org/wiki/Global_Village_Tech_Park"
+      },
+      {
+        "name": "Kempegowda Airport",
+        "area": "Devanahalli",
+        "lat": 13.19889,
+        "lng": 77.70556,
+        "src": "https://en.wikipedia.org/wiki/Kempegowda_International_Airport"
+      }
+    ],
+    "core": [
+      77.5946,
+      12.9716
+    ],
+    "authority": "Greater Bengaluru Authority (GBA)"
+  },
+  "gurgaon": {
+    "name": "Gurugram",
+    "magicbricks": "gurgaon",
+    "bbox": [
+      28.33,
+      76.88,
+      28.55,
+      77.16
+    ],
+    "keep": [
+      28.2,
+      76.7,
+      28.7,
+      77.3
+    ],
+    "view": [
+      28.36,
+      76.94,
+      28.5,
+      77.13
+    ],
+    "center": [
+      77.065,
+      28.425
+    ],
+    "zoom": 12.4,
+    "rera": "HRERA",
+    "rera_url": "https://haryanarera.gov.in"
+  },
+  "mumbai": {
+    "name": "Mumbai",
+    "magicbricks": "mumbai",
+    "bbox": [
+      18.89,
+      72.77,
+      19.3,
+      73.05
+    ],
+    "center": [
+      72.88,
+      19.08
+    ],
+    "zoom": 11.4,
+    "rera": "MahaRERA",
+    "rera_url": "https://maharera.maharashtra.gov.in"
+  }
+}

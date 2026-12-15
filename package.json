@@ -1,0 +1,10 @@
+{
+  "name": "real-estate-blr",
+  "version": "0.2.0",
+  "description": "Every housing project in Bengaluru on one map: prices, RERA, GBA zones, open and coming metro. CLI for the site's data.",
+  "type": "module",
+  "bin": { "flatfinder": "cli/flatfinder.mjs" },
+  "files": ["cli", "web/src/filters.js"],
+  "license": "MIT",
+  "repository": "github:vishalaadee/real-estate-blr"
+}

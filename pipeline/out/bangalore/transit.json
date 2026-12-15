@@ -1,0 +1,1614 @@
+[
+{
+"name": "Jayadeva Hospital",
+"lat": 12.91673,
+"lng": 77.59997,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink",
+"Yellow"
+]
+},
+{
+"name": "Nadaprabhu Kempegowda Station, Majestic",
+"lat": 12.97571,
+"lng": 77.57288,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green",
+"Purple"
+]
+},
+{
+"name": "Rashtreeya Vidyalaya Road",
+"lat": 12.92158,
+"lng": 77.5802,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green",
+"Yellow"
+]
+},
+{
+"name": "Madavara",
+"lat": 13.05742,
+"lng": 77.47281,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Chikkabidarakallu",
+"lat": 13.05236,
+"lng": 77.48792,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Manjunathanagara",
+"lat": 13.05009,
+"lng": 77.49445,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Whitefield (Kadugodi)",
+"lat": 12.99574,
+"lng": 77.75795,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Hopefarm Channasandra",
+"lat": 12.9873,
+"lng": 77.75388,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Pattandur Agrahara",
+"lat": 12.98764,
+"lng": 77.73777,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Sri Sathya Sai Hospital",
+"lat": 12.98119,
+"lng": 77.72754,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Nallurahalli",
+"lat": 12.97664,
+"lng": 77.72488,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Kundalahalli",
+"lat": 12.97759,
+"lng": 77.71556,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Seetharampalya",
+"lat": 12.98086,
+"lng": 77.70879,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Hoodi",
+"lat": 12.9888,
+"lng": 77.71133,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Garudacharpalya",
+"lat": 12.99345,
+"lng": 77.70368,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Singayyanapalya",
+"lat": 12.99654,
+"lng": 77.69272,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Krishnarajapura",
+"lat": 12.9999,
+"lng": 77.67767,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Benniganahalli",
+"lat": 12.99652,
+"lng": 77.66846,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Delta Electronics Bommasandra",
+"lat": 12.81939,
+"lng": 77.68835,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Huskur Road",
+"lat": 12.83916,
+"lng": 77.67737,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Infosys Foundation Konappana Agrahara",
+"lat": 12.84644,
+"lng": 77.67119,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Electronic City",
+"lat": 12.85651,
+"lng": 77.66352,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Beratena Agrahara",
+"lat": 12.86388,
+"lng": 77.6579,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Hosa Road",
+"lat": 12.87075,
+"lng": 77.65245,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Singasandra",
+"lat": 12.88082,
+"lng": 77.64485,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Kudlu Gate",
+"lat": 12.88993,
+"lng": 77.63922,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Hongasandra",
+"lat": 12.9017,
+"lng": 77.63199,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Bommanahalli",
+"lat": 12.91062,
+"lng": 77.62648,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Central Silk Board",
+"lat": 12.91658,
+"lng": 77.62057,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "BTM Layout",
+"lat": 12.91659,
+"lng": 77.60812,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Ragigudda",
+"lat": 12.91708,
+"lng": 77.5883,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Dasarahalli",
+"lat": 13.04326,
+"lng": 77.51255,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Jalahalli",
+"lat": 13.03941,
+"lng": 77.51974,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Srirampura",
+"lat": 12.99653,
+"lng": 77.5632,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Baiyappanahalli",
+"lat": 12.99076,
+"lng": 77.65236,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Swami Vivekananda Road",
+"lat": 12.98593,
+"lng": 77.6449,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Indiranagar",
+"lat": 12.97833,
+"lng": 77.63866,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Halasuru",
+"lat": 12.9765,
+"lng": 77.62669,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Trinity",
+"lat": 12.97302,
+"lng": 77.61702,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Mahatma Gandhi Road",
+"lat": 12.97553,
+"lng": 77.60679,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Cubbon Park",
+"lat": 12.98096,
+"lng": 77.59758,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Dr. B. R. Ambedkar Station, Vidhana Soudha",
+"lat": 12.97874,
+"lng": 77.59164,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Sir M. Visvesvaraya Stn., Central College",
+"lat": 12.97452,
+"lng": 77.58422,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Krantivira Sangolli Rayanna Railway Station",
+"lat": 12.97588,
+"lng": 77.56538,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Magadi Road",
+"lat": 12.97563,
+"lng": 77.55535,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Sri Balagangadharanatha Swamiji Station, Hosahalli",
+"lat": 12.97429,
+"lng": 77.54562,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Vijayanagar",
+"lat": 12.97096,
+"lng": 77.5374,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Attiguppe",
+"lat": 12.96189,
+"lng": 77.53358,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Deepanjali Nagar",
+"lat": 12.95206,
+"lng": 77.53701,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Mysore Road",
+"lat": 12.94672,
+"lng": 77.53016,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Mantri Square Sampige Road",
+"lat": 12.99046,
+"lng": 77.57073,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Mahakavi Kuvempu Road",
+"lat": 12.99853,
+"lng": 77.5569,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Rajajinagar",
+"lat": 13.00052,
+"lng": 77.54966,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Mahalakshmi",
+"lat": 13.00805,
+"lng": 77.54881,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Sandal Soap Factory",
+"lat": 13.01465,
+"lng": 77.55398,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Peenya",
+"lat": 13.03302,
+"lng": 77.5332,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Peenya Industry",
+"lat": 13.03632,
+"lng": 77.52549,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Yelachenahalli",
+"lat": 12.89605,
+"lng": 77.57012,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Jaya Prakash Nagar",
+"lat": 12.90747,
+"lng": 77.57313,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Banashankari",
+"lat": 12.91522,
+"lng": 77.5736,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Jayanagar",
+"lat": 12.92951,
+"lng": 77.58014,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "South End Circle",
+"lat": 12.93826,
+"lng": 77.58006,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Lalbagh",
+"lat": 12.94653,
+"lng": 77.58002,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "National College",
+"lat": 12.95053,
+"lng": 77.57369,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Krishna Rajendra Market",
+"lat": 12.96088,
+"lng": 77.57466,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Chickpete",
+"lat": 12.9669,
+"lng": 77.57456,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Jnanabharathi",
+"lat": 12.93542,
+"lng": 77.51218,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Pantharapalya - Nayandahalli",
+"lat": 12.94167,
+"lng": 77.52512,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Kengeri Bus Terminal",
+"lat": 12.91479,
+"lng": 77.48777,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Kengeri",
+"lat": 12.90791,
+"lng": 77.47658,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Rajarajeshwari Nagar",
+"lat": 12.9366,
+"lng": 77.51968,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Pattanagere",
+"lat": 12.9243,
+"lng": 77.49828,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "S.G. Palya (Suddagunte Palya)",
+"lat": 12.9295,
+"lng": 77.60054,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Kalena Agrahara",
+"lat": 12.87158,
+"lng": 77.59373,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Hulimavu",
+"lat": 12.88083,
+"lng": 77.59586,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Bilekahalli-I.I.M.B",
+"lat": 12.89572,
+"lng": 77.59959,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Challaghatta",
+"lat": 12.89735,
+"lng": 77.46129,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Silk Institute",
+"lat": 12.86173,
+"lng": 77.52995,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Thalaghattapura",
+"lat": 12.87141,
+"lng": 77.5384,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Vajarahalli",
+"lat": 12.87744,
+"lng": 77.54474,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Doddakallasandra",
+"lat": 12.88464,
+"lng": 77.55275,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Konanakunte Cross",
+"lat": 12.88897,
+"lng": 77.56267,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "N.S. Palya - J.P. Nagar 4th Phase",
+"lat": 12.90977,
+"lng": 77.60014,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Biocon Hebbagodi",
+"lat": 12.82903,
+"lng": 77.68137,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Yellow"
+]
+},
+{
+"name": "Nagasandra",
+"lat": 13.04795,
+"lng": 77.50014,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Yeshwantpur",
+"lat": 13.02327,
+"lng": 77.54988,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Kadugodi Tree Park",
+"lat": 12.98565,
+"lng": 77.74701,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Purple"
+]
+},
+{
+"name": "Goraguntepalya",
+"lat": 13.02833,
+"lng": 77.54085,
+"kind": "metro",
+"status": "open",
+"lines": [
+"Green"
+]
+},
+{
+"name": "Tannery Road",
+"lat": 13.00959,
+"lng": 77.61395,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Lakkasandra",
+"lat": 12.94949,
+"lng": 77.60304,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Rashtriya Military School",
+"lat": 12.96528,
+"lng": 77.60695,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Kadugundanahalli",
+"lat": 13.02996,
+"lng": 77.62073,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Venkateshapura",
+"lat": 13.01731,
+"lng": 77.61802,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Shivajinagar",
+"lat": 12.98385,
+"lng": 77.60204,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Krishnarajapuram",
+"lat": 13.00008,
+"lng": 77.67737,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Dairy Circle",
+"lat": 12.94122,
+"lng": 77.60243,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Langford Town",
+"lat": 12.95623,
+"lng": 77.60586,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Nagawara",
+"lat": 13.04122,
+"lng": 77.62502,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue",
+"Pink"
+]
+},
+{
+"name": "JP Nagar 4th Phase",
+"lat": 12.90985,
+"lng": 77.60009,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Orange"
+]
+},
+{
+"name": "Saraswathi Nagar",
+"lat": 12.99371,
+"lng": 77.6855,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Bagmane DRDO Sports Complex",
+"lat": 12.98592,
+"lng": 77.69076,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Doddanakundi",
+"lat": 12.97561,
+"lng": 77.69703,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "ISRO",
+"lat": 12.96898,
+"lng": 77.70112,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Marathahalli",
+"lat": 12.95796,
+"lng": 77.70133,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Kodibisanahalli",
+"lat": 12.94521,
+"lng": 77.69811,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Embassy Tech Village Kadubeesanahalli",
+"lat": 12.93221,
+"lng": 77.68755,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Prestige Bellandur",
+"lat": 12.9278,
+"lng": 77.68036,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "InMobi Ibbaluru",
+"lat": 12.92103,
+"lng": 77.66315,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Agara Lake",
+"lat": 12.92068,
+"lng": 77.64373,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "HSR Layout",
+"lat": 12.91646,
+"lng": 77.63315,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Hebbal",
+"lat": 13.04395,
+"lng": 77.59316,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Kempapura",
+"lat": 13.0437,
+"lng": 77.60516,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Veerannapalya",
+"lat": 13.041,
+"lng": 77.61805,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "HBR Layout",
+"lat": 13.03252,
+"lng": 77.62982,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Kalyan Nagar",
+"lat": 13.02621,
+"lng": 77.63807,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "HRBR Layout",
+"lat": 13.02257,
+"lng": 77.64737,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Horamavu",
+"lat": 13.01739,
+"lng": 77.65956,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Kasturinagara",
+"lat": 13.00803,
+"lng": 77.66263,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "KIAL Terminals",
+"lat": 13.19818,
+"lng": 77.71291,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Airport City",
+"lat": 13.19835,
+"lng": 77.68699,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Doddajala",
+"lat": 13.18838,
+"lng": 77.64463,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Bagalur Cross",
+"lat": 13.11936,
+"lng": 77.60982,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Yelahanka",
+"lat": 13.10185,
+"lng": 77.60021,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Kodigehalli",
+"lat": 13.05674,
+"lng": 77.59368,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Jakkur Cross",
+"lat": 13.07005,
+"lng": 77.59312,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Blue"
+]
+},
+{
+"name": "Pottery Town",
+"lat": 13.00065,
+"lng": 77.60943,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "Cantonment",
+"lat": 12.99179,
+"lng": 77.60622,
+"kind": "metro",
+"status": "construction",
+"lines": [
+"Pink"
+]
+},
+{
+"name": "ORR-West Line (Orange Line)",
+"lat": 12.98811,
+"lng": 77.51566,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Orange"
+]
+},
+{
+"name": "ORR-West Line (Orange Line)",
+"lat": 12.94708,
+"lng": 77.55239,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Orange"
+]
+},
+{
+"name": "ORR-West Line (Orange Line)",
+"lat": 13.0404,
+"lng": 77.53808,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Orange"
+]
+},
+{
+"name": "ORR-West Line (Orange Line)",
+"lat": 13.01764,
+"lng": 77.56328,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Orange"
+]
+},
+{
+"name": "Red Line (Sarjapur \u21d4 Hebbal)",
+"lat": 13.02937,
+"lng": 77.58601,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Red"
+]
+},
+{
+"name": "Red Line (Sarjapur \u21d4 Hebbal)",
+"lat": 12.92709,
+"lng": 77.62155,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Red"
+]
+},
+{
+"name": "Red Line (Sarjapur \u21d4 Hebbal)",
+"lat": 13.03632,
+"lng": 77.59223,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Red"
+]
+},
+{
+"name": "Red Line (Sarjapur \u21d4 Hebbal)",
+"lat": 12.97794,
+"lng": 77.60191,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Red"
+]
+},
+{
+"name": "Red Line (Sarjapur \u21d4 Hebbal)",
+"lat": 12.88751,
+"lng": 77.70326,
+"kind": "metro",
+"status": "proposed",
+"lines": [
+"Red"
+]
+},
+{
+"name": "Nagawara",
+"lat": 13.04228,
+"lng": 77.62486,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Singena Agrahara",
+"lat": 12.84044,
+"lng": 77.71207,
+"kind": "suburban",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Myadarahalli",
+"lat": 13.06805,
+"lng": 77.51416,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Shettyhalli",
+"lat": 13.05253,
+"lng": 77.534,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Kanakanagar",
+"lat": 13.03662,
+"lng": 77.6108,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Nagawara",
+"lat": 13.0268,
+"lng": 77.61895,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Sevanagar",
+"lat": 13.00452,
+"lng": 77.63678,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Kasturinagar",
+"lat": 13.00423,
+"lng": 77.65515,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Mathikere",
+"lat": 13.03381,
+"lng": 77.55595,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Yesvantpur",
+"lat": 13.02496,
+"lng": 77.55001,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Hebbal",
+"lat": 13.04139,
+"lng": 77.59169,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Banaswadi",
+"lat": 13.00654,
+"lng": 77.62765,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Chikkabanavara",
+"lat": 13.0747,
+"lng": 77.50551,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Bellandur",
+"lat": 12.93716,
+"lng": 77.70688,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Carmelaram",
+"lat": 12.89986,
+"lng": 77.7065,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Ambedkar Nagar",
+"lat": 12.88485,
+"lng": 77.70786,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Huskur",
+"lat": 12.85891,
+"lng": 77.71021,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Heelalige",
+"lat": 12.80929,
+"lng": 77.71061,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Jakkur",
+"lat": 13.07783,
+"lng": 77.61151,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "R. K. Hegdenagar",
+"lat": 13.06965,
+"lng": 77.62104,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Thanisandra",
+"lat": 13.05854,
+"lng": 77.63376,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Hennur",
+"lat": 13.03728,
+"lng": 77.64936,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Horamavu",
+"lat": 13.02504,
+"lng": 77.65932,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Channasandra",
+"lat": 13.00927,
+"lng": 77.66285,
+"kind": "suburban",
+"status": "construction",
+"lines": []
+},
+{
+"name": "Agara Lake",
+"lat": 12.92055,
+"lng": 77.64363,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Hosahalli-Kadabagere Line",
+"lat": 12.98057,
+"lng": 77.53197,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Purple Line Extension (Beyond Whitefield (Kadugodi))",
+"lat": 12.9991,
+"lng": 77.75773,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Hosahalli-Kadabagere Line",
+"lat": 12.98479,
+"lng": 77.49881,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Hosahalli-Kadabagere Line",
+"lat": 12.98843,
+"lng": 77.47976,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Red Line Depot",
+"lat": 12.84977,
+"lng": 77.78318,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+},
+{
+"name": "Jakkasandra Pocket Track",
+"lat": 12.92476,
+"lng": 77.63375,
+"kind": "metro",
+"status": "proposed",
+"lines": []
+}
+]

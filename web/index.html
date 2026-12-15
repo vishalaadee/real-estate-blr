@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <title>Real Estate BLR · every housing project in Bengaluru</title>
+  <meta name="description" content="Every housing project in Bengaluru on one map: prices and rents from live listings, RERA numbers, GBA zones (North, East, South, West, Central), open and upcoming metro, and a buyer's guide with stamp duty, GST and EMI calculators.">
+</head>
+<body data-view="list">
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="brand-name">Real Estate <b>BLR</b></span>
+      <select id="city" aria-label="City"></select>
+      <span class="city-name" id="city-name"></span>
+    </div>
+    <div class="search" id="search">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search a society, builder or area" autocomplete="off" spellcheck="false"
+        role="combobox" aria-expanded="false" aria-controls="q-list" aria-autocomplete="list" aria-label="Search societies, builders or areas">
+      <kbd>/</kbd>
+      <ul id="q-list" role="listbox" hidden></ul>
+    </div>
+    <nav class="top-actions">
+      <button id="btn-areas" class="tbtn" aria-label="Areas: zones, localities and coming metro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.5L21 4v13.5L15 20l-6-2.5L3 20z"/><path d="M9 4v13.5M15 6.5V20"/></svg><span class="lbl">Areas</span></button>
+      <button id="btn-guide" class="tbtn" aria-label="Buyer's guide and cost calculator"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7h8M8 11h6"/></svg><span class="lbl">Guide</span></button>
+      <button id="btn-saved" class="tbtn" aria-label="Saved societies"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><span class="lbl">Saved</span><b id="saved-n" hidden></b></button>
+      <button id="btn-help" class="tbtn" aria-label="How this site works"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6M12 17h.01"/></svg><span class="lbl">Help</span></button>
+    </nav>
+  </header>
+
+  <main class="layout" id="layout">
+    <aside class="side" id="side" aria-label="Results and filters">
+      <!-- results -->
+      <section class="view" id="v-list">
+        <div class="quick">
+          <div class="quick-top">
+            <div class="seg" id="mode" role="group" aria-label="Buy or rent">
+              <button data-m="buy" aria-pressed="true">Buy</button><button data-m="rent" aria-pressed="false">Rent</button>
+            </div>
+            <button class="fbtn" id="btn-filters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filters<b id="f-count" hidden></b></button>
+          </div>
+          <div class="bhk" id="q-bhk" role="group" aria-label="BHK"></div>
+          <div class="zones" id="q-zone" role="group" aria-label="Zone of Bengaluru"></div>
+        </div>
+        <div class="pills" id="pills"></div>
+        <div class="res-head">
+          <p class="count" aria-live="polite"><b id="count">0</b> <span id="count-label">societies</span><span class="count-sub" id="count-sub"></span></p>
+          <label class="sort"><span class="sr">Sort by</span><select id="sort"></select></label>
+        </div>
+        <div class="legend" id="legend" hidden></div>
+        <div class="state-msg" id="list-msg" hidden></div>
+        <ol class="results" id="results"></ol>
+        <button class="more" id="more" hidden></button>
+        <footer class="side-foot" id="side-foot">
+          <div class="dls">
+            <button class="linkbtn" id="dl-results">Download these results (CSV)</button>
+            <a class="linkbtn" id="dl-all" download>All societies (CSV)</a>
+            <a class="linkbtn" id="dl-units" download>Unit types and bedrooms (CSV)</a>
+          </div>
+          <p class="fine" id="about"></p>
+        </footer>
+      </section>
+
+      <!-- filters -->
+      <section class="view sheet" id="v-filters" hidden aria-labelledby="f-title">
+        <div class="sheet-head">
+          <button class="back" id="f-back" aria-label="Back to results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <h2 id="f-title">Filters</h2>
+          <button class="linkbtn" id="f-reset">Reset all</button>
+        </div>
+        <div class="sheet-body" id="f-body">
+          <fieldset><legend>Area</legend>
+            <div class="chips" id="f-zone" role="group" aria-label="Zones"></div>
+            <p class="hint">Zones are the five GBA city corporations. Outside GBA limits, a project goes to the zone in its direction, marked "outskirts".</p>
+            <input type="search" id="loc-q" placeholder="Find a locality, e.g. Whitefield" aria-label="Find a locality">
+            <div class="checklist" id="loc-list"></div>
+            <label class="check"><input type="checkbox" id="f-gba"> Only inside GBA limits (city corporation khata)</label>
+          </fieldset>
+          <fieldset><legend id="l-budget">Budget</legend>
+            <div class="minmax"><label><span>Min</span><select id="f-pmin"></select></label><span class="to">to</span><label><span>Max</span><select id="f-pmax"></select></label></div>
+            <p class="hint" id="h-budget"></p>
+          </fieldset>
+          <fieldset><legend>Property type</legend><div class="chips" id="f-kind"></div></fieldset>
+          <fieldset><legend>Home size</legend>
+            <div class="minmax"><label><span>Min</span><select id="f-smin"></select></label><span class="to">to</span><label><span>Max</span><select id="f-smax"></select></label></div>
+          </fieldset>
+          <fieldset><legend>Commute to office</legend>
+            <div class="row2">
+              <select id="f-hub" aria-label="Office or job hub"></select>
+              <button class="ghost small" id="f-pick" type="button">Pick on map</button>
+            </div>
+            <div class="chips" id="f-km" role="group" aria-label="Distance"></div>
+            <p class="hint">Straight-line distance. Travel time varies a lot with traffic.</p>
+          </fieldset>
+          <fieldset><legend>Metro</legend>
+            <p class="sub">Open metro station within</p>
+            <div class="seg wide" id="f-metro" role="group" aria-label="Open metro station within"></div>
+            <p class="sub">Metro coming (Pink, Blue lines) within</p>
+            <div class="seg wide" id="f-metro-soon" role="group" aria-label="Metro station under construction within"></div>
+          </fieldset>
+          <fieldset><legend>Close to</legend><div class="chips" id="f-near"></div></fieldset>
+          <fieldset><legend>Smallest bedroom</legend>
+            <div class="chips" id="f-room"></div>
+            <label class="check"><input type="checkbox" id="f-est"> Include "probably fits" (estimated from the home's size)</label>
+            <p class="hint" id="h-room"></p>
+          </fieldset>
+          <fieldset><legend>Amenities</legend>
+            <div class="chips" id="f-amen"></div>
+            <details class="more-amen" id="amen-more">
+              <summary>All amenities</summary>
+              <input type="search" id="amen-q" placeholder="Find an amenity" aria-label="Find an amenity">
+              <div class="checklist" id="amen-list"></div>
+            </details>
+          </fieldset>
+          <fieldset><legend>Status and RERA</legend>
+            <div class="seg wide" id="f-status" role="group" aria-label="Construction status"></div>
+            <p class="sub">Ready, or possession promised by</p>
+            <div class="seg wide" id="f-ready-by" role="group" aria-label="Possession by"></div>
+            <label class="check"><input type="checkbox" id="f-rera"> Only projects showing a RERA registration number</label>
+          </fieldset>
+          <fieldset><legend>Resident rating</legend><div class="seg wide" id="f-rating" role="group" aria-label="Minimum resident rating"></div></fieldset>
+        </div>
+        <div class="sheet-foot"><button class="primary block" id="f-done">Show results</button></div>
+      </section>
+
+      <!-- one society -->
+      <section class="view sheet" id="v-detail" hidden>
+        <div class="sheet-head">
+          <button class="back" id="d-back" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <span class="head-title" id="d-title"></span>
+          <span class="head-actions">
+            <button class="iconbtn" id="d-share" aria-label="Share this society"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg></button>
+            <button class="iconbtn star" id="d-save" aria-pressed="false" aria-label="Save"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></button>
+          </span>
+        </div>
+        <div class="sheet-body detail" id="detail"></div>
+      </section>
+
+      <!-- areas -->
+      <section class="view sheet" id="v-areas" hidden aria-labelledby="a-title">
+        <div class="sheet-head">
+          <button class="back" id="a-back" aria-label="Back to results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <h2 id="a-title">Areas of Bengaluru</h2>
+          <span></span>
+        </div>
+        <div class="sheet-body areas" id="areas"></div>
+      </section>
+
+      <!-- guide -->
+      <section class="view sheet" id="v-guide" hidden aria-labelledby="g-title">
+        <div class="sheet-head">
+          <button class="back" id="g-back" aria-label="Back to results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <h2 id="g-title">Buyer's guide</h2>
+          <span></span>
+        </div>
+        <div class="sheet-body guide" id="guide"></div>
+      </section>
+
+      <!-- saved -->
+      <section class="view sheet" id="v-saved" hidden aria-labelledby="s-title">
+        <div class="sheet-head">
+          <button class="back" id="s-back" aria-label="Back to results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <h2 id="s-title">Saved</h2>
+          <span></span>
+        </div>
+        <div class="sheet-body">
+          <div class="saved-actions">
+            <label class="check"><input type="checkbox" id="s-only"> Show only saved on the map and in results</label>
+            <div class="row-gap">
+              <button class="ghost small" id="s-share">Copy share link</button>
+              <button class="ghost small" id="s-paste">Add by names</button>
+              <button class="linkbtn danger" id="s-clear">Clear list</button>
+            </div>
+          </div>
+          <div class="compare-bar" id="s-compare-bar" hidden><button class="ghost small" id="s-compare">Compare side by side</button></div>
+          <div class="compare" id="compare" hidden></div>
+          <ol class="results" id="s-list"></ol>
+          <p class="state-msg" id="s-empty">Nothing saved yet. Tap the star on any society to keep it here. Saved lists stay on this device.</p>
+        </div>
+      </section>
+    </aside>
+
+    <section class="mapwrap" id="mapwrap" aria-label="Map">
+      <div id="map"></div>
+      <div class="map-top" id="map-top">
+        <span class="map-count" id="map-count"></span>
+        <button class="fbtn small" id="map-filters">Filters<b id="map-f-count" hidden></b></button>
+      </div>
+      <div class="map-ctl">
+        <button class="mbtn" id="m-fit" title="Fit the map to these results" aria-label="Fit the map to these results"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+        <button class="mbtn" id="m-locate" title="Show my location" aria-label="Show my location"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3"/></svg></button>
+      </div>
+      <div class="map-legend" id="map-legend"></div>
+      <div class="map-msg" id="map-msg" hidden></div>
+      <div class="pick-msg" id="pick-msg" hidden>Tap the map where your office is <button class="linkbtn" id="pick-cancel">Cancel</button></div>
+      <div class="peek" id="peek" hidden></div>
+    </section>
+  </main>
+
+  <button class="fab" id="fab" aria-label="Show map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-6 2.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z M9 4v13.5M15 6.5V20"/></svg><span id="fab-label">Map</span></button>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <form method="dialog" class="dlg">
+      <h2 id="help-title">How Real Estate BLR works</h2>
+      <div id="help-body"></div>
+      <div class="dlg-foot"><button class="primary" value="close">Got it</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="paste" aria-labelledby="paste-title">
+    <form method="dialog" class="dlg" id="paste-form">
+      <h2 id="paste-title">Add societies by name</h2>
+      <p class="fine">Paste names, one per line or separated by commas. Each is matched to the closest society.</p>
+      <textarea id="paste-text" rows="6" placeholder="Prestige Lakeside Habitat&#10;Sobha Dream Acres&#10;Brigade Metropolis"></textarea>
+      <p class="fine" id="paste-result" aria-live="polite"></p>
+      <div class="dlg-foot"><button class="ghost" value="close">Close</button><button class="primary" id="paste-add" value="">Add</button></div>
+    </form>
+  </dialog>
+
+  <noscript><p class="state-msg">Real Estate BLR needs JavaScript to filter projects.</p></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
